@@ -3,65 +3,103 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Royal Mobile Rajula - નવા મોબાઇલ, મોબાઇલ એક્સેસરીઝ અને મોબાઇલ રિપેરિંગ.">
-<title>Royal Mobile Rajula | Official Showroom</title>
+<meta name="description" content="Royal Mobile Rajula - નવા મોબાઇલ, મોબાઇલ રિપેરિંગ અને તમામ મોબાઇલ એક્સેસરીઝ વ્યાજબી ભાવે.">
+<title>Royal Mobile Rajula | મોબાઇલ અને એક્સેસરીઝ</title>
 <style>
-:root{--navy:#101b38;--blue:#155eef;--gold:#f5c542;--ink:#172033;--muted:#667085;--paper:#f6f8fc}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Gujarati",sans-serif;color:var(--ink);background:var(--paper)}
-a{text-decoration:none;color:inherit}.top{background:#0b1225;color:#fff;text-align:center;padding:8px 12px;font-size:14px}
-header{background:linear-gradient(120deg,#101b38,#172e61);color:white;padding:18px 16px 30px}
-nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:20px}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}.navlinks a{color:#e8edff}
-.hero{max-width:1100px;margin:30px auto 0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px}
-.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.12;margin:0 0 12px}.hero p{color:#dce5ff;font-size:18px;line-height:1.7}
-.hero img{width:100%;max-width:480px;display:block;margin:auto;border-radius:18px;background:#fff;object-fit:contain}
-.btn{display:inline-block;padding:13px 18px;border-radius:10px;font-weight:700;margin:6px 6px 0 0}.primary{background:var(--gold);color:#171717}.green{background:#16a34a;color:#fff}.outline{border:1px solid #cbd5e1;color:#fff}
-main{max-width:1100px;margin:auto;padding:26px 16px}.section{margin:28px 0}.section h2{font-size:27px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 18px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid #e5eaf2;border-radius:15px;padding:18px;box-shadow:0 5px 18px #1720330b}.emoji{font-size:34px}.card h3{margin:10px 0 6px}.price{font-weight:800;color:#0b5bd3;margin:10px 0}.small{font-size:13px;color:var(--muted);line-height:1.6}
-.social{display:flex;gap:10px;flex-wrap:wrap}.social a{background:white;border:1px solid #e1e6ef;border-radius:10px;padding:12px 15px;font-weight:700}
-.contact{background:#101b38;color:white;border-radius:18px;padding:24px}.contact p{color:#e0e7ff;line-height:1.8}
-footer{text-align:center;padding:22px;color:#667085;font-size:13px}
-@media(max-width:720px){.hero{grid-template-columns:1fr;text-align:center}.hero img{max-width:340px}.grid{grid-template-columns:1fr 1fr}.navlinks{gap:10px}}
-@media(max-width:430px){.grid{grid-template-columns:1fr}.nav{justify-content:center}}
+:root{--ink:#17202b;--muted:#667085;--gold:#e7ad42;--cream:#f7f8fa;--line:#e8ebef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Gujarati",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#fffefaee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px}.logo{width:43px;height:43px;border-radius:13px;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:20px;font-weight:900}
+nav{display:flex;gap:25px;color:#475467;font-size:14px}nav a:hover{color:#b47b17}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;background:var(--gold);color:#1b2028;font-weight:800;border:0}
+.btn.dark{background:var(--ink);color:white}.hero{background:linear-gradient(120deg,#f4f5f6 0%,#fff 60%,#f9f1df 100%);padding:76px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
+.eyebrow{display:inline-block;color:#9a6812;background:#fff2d7;border:1px solid #f2dfb8;padding:6px 12px;border-radius:30px;font-size:13px;font-weight:700}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.13;letter-spacing:-1.8px;margin:18px 0 16px}
+h1 span{color:#b47b17}.lead{font-size:18px;color:#5e6876;max-width:580px;margin-bottom:27px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-art{min-height:340px;border-radius:28px;background:linear-gradient(145deg,#202a37,#111821);position:relative;display:grid;place-items:center;overflow:hidden;box-shadow:0 25px 60px #1823332b}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff22;border-radius:50%;width:330px;height:330px}.hero-art:after{width:450px;height:450px}
+.phone{width:155px;height:270px;border:7px solid #d9dce1;border-radius:27px;background:linear-gradient(145deg,#e8b64f,#f7e4a8 48%,#7c8796);position:relative;z-index:1;box-shadow:0 18px 40px #0008;transform:rotate(-8deg)}
+.phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:48px;height:8px;border-radius:9px;background:#202630}
+.phone:after{content:"RM";position:absolute;inset:0;display:grid;place-items:center;font-size:40px;font-weight:900;color:#ffffffa8}
+.art-tag{position:absolute;z-index:2;background:white;border-radius:12px;padding:10px 14px;font-size:13px;font-weight:800;box-shadow:0 8px 25px #0003}.tag1{top:48px;left:25px}.tag2{bottom:42px;right:22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px;max-width:570px}.stat{border-left:2px solid var(--gold);padding-left:12px}.stat strong{display:block;font-size:18px}.stat small{color:var(--muted)}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:clamp(28px,4vw,40px);margin:0 0 9px;letter-spacing:-.8px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:17px;padding:25px;background:#fff;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 35px #17202b10}
+.icon{width:48px;height:48px;border-radius:14px;background:#fff3dc;display:grid;place-items:center;font-size:23px;margin-bottom:16px}.card h3{margin:0 0 8px;font-size:20px}.card p{margin:0;color:var(--muted);font-size:15px}
+.offer{background:var(--ink);color:#fff;border-radius:24px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:25px}.offer p{color:#c5ccd5;margin:5px 0 0}.offer h2{font-size:clamp(26px,4vw,38px);margin:0}
+.why{background:var(--cream)}.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.why-panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}.check{display:flex;gap:12px;margin:15px 0;color:#475467}.check b{color:#b47b17}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-box{border:1px solid var(--line);border-radius:18px;padding:27px}.contact-box h3{margin-top:0}.contact-row{margin:16px 0;color:#475467}.contact-row strong{display:block;color:var(--ink)}
+footer{background:#111821;color:#dce1e7;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aab3bf}
+.float{position:fixed;right:18px;bottom:18px;background:#20b866;color:white;padding:13px 17px;border-radius:50px;font-weight:800;box-shadow:0 8px 24px #0003;z-index:8}
+@media(max-width:760px){nav{display:none}.hero{padding:48px 0}.hero-grid,.why-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:290px}.cards{grid-template-columns:1fr}.offer{align-items:flex-start;flex-direction:column;padding:28px}.stats{gap:8px}.stat strong{font-size:16px}section{padding:58px 0}}
+
+.gallery-section{background:#f7f8fa}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery-card{background:#fff;border:1px solid #e8ebef;border-radius:16px;overflow:hidden}
+.gallery-card img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#eef0f3}
+.gallery-card p{margin:0;padding:10px 12px;font-weight:700;text-align:center}
+@media(max-width:760px){.gallery-grid{grid-template-columns:repeat(2,1fr)}}
+
 </style>
 </head>
 <body>
-<div class="top">📍 જૂની મામલતદાર વાળી શેરી, ટાવર રોડ, રાજુલા · 📞 7405750357</div>
-<header>
-<nav><div class="brand">👑 ROYAL MOBILE RAJULA</div>
-<div class="navlinks"><a href="#products">મોબાઇલ</a><a href="#services">સર્વિસ</a><a href="#social">સોશિયલ મીડિયા</a><a href="#contact">સંપર્ક</a></div></nav>
-<div class="hero">
-<div><h1>તમારું પોતાનું<br>મોબાઇલ શોરૂમ!</h1>
-<p>નવા મોબાઇલ, મોબાઇલ એક્સેસરીઝ અને વિશ્વાસપાત્ર મોબાઇલ રિપેરિંગ સેવા — બધું એક જ જગ્યાએ.</p>
-<a class="btn primary" href="#products">પ્રોડક્ટ્સ જુઓ</a>
-<a class="btn green" href="https://wa.me/917405750357?text=નમસ્તે%20Royal%20Mobile%20Rajula%2C%20મને%20માહિતી%20જોઈએ.">WhatsApp પૂછપરછ</a></div>
-<img src="royal-mobile-logo.jpg" alt="Royal Mobile Accessories King logo">
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">R</span><span>ROYAL MOBILE<br><small style="font-size:11px;letter-spacing:2px;color:#9a6812">RAJULA</small></span></a>
+<nav><a href="#home">હોમ</a><a href="#services">અમારી સેવાઓ</a><a href="#gallery">ફોટા</a><a href="#about">અમારા વિશે</a><a href="#contact">સંપર્ક</a></nav>
+<a class="btn" href="#contact">સંપર્ક કરો</a>
 </div></header>
 <main>
-<section class="section" id="products"><h2>📱 અમારા પ્રોડક્ટ્સ</h2><p class="sub">ભાવ વેબસાઇટ પર અપડેટ કરી શકશો. હાલ ભાવ જાણવા WhatsApp કરો.</p>
-<div class="grid">
-<div class="card"><div class="emoji">📱</div><h3>નવા સ્માર્ટફોન</h3><p class="small">બધી જાણીતી કંપનીના નવા મોબાઇલ.</p><div class="price">કિંમત માટે પૂછો</div><a class="btn green" href="https://wa.me/917405750357?text=નવા%20મોબાઇલની%20કિંમત%20જણાવો">ભાવ પૂછો</a></div>
-<div class="card"><div class="emoji">🛡️</div><h3>ટેમ્પર ગ્લાસ</h3><p class="small">મોબાઇલ સ્ક્રીન પ્રોટેક્શન માટે.</p><div class="price">કિંમત માટે પૂછો</div><a class="btn green" href="https://wa.me/917405750357?text=ટેમ્પર%20ગ્લાસની%20કિંમત%20જણાવો">ભાવ પૂછો</a></div>
-<div class="card"><div class="emoji">🎧</div><h3>મોબાઇલ એક્સેસરીઝ</h3><p class="small">ઇયરફોન, ચાર્જર, કેબલ અને વધુ.</p><div class="price">કિંમત માટે પૂછો</div><a class="btn green" href="https://wa.me/917405750357?text=મોબાઇલ%20એક્સેસરીઝની%20માહિતી%20આપો">ભાવ પૂછો</a></div>
-<div class="card"><div class="emoji">✨</div><h3>મોબાઇલ કવર</h3><p class="small">વિવિધ મોડલ માટે સુંદર કવર.</p><div class="price">કિંમત માટે પૂછો</div><a class="btn green" href="https://wa.me/917405750357?text=મોબાઇલ%20કવરની%20કિંમત%20જણાવો">ભાવ પૂછો</a></div>
-<div class="card"><div class="emoji">🎨</div><h3>બેક લેમિનેશન</h3><p class="small">મોબાઇલ માટે બેક લેમિનેશન.</p><div class="price">કિંમત માટે પૂછો</div><a class="btn green" href="https://wa.me/917405750357?text=બેક%20લેમિનેશનની%20માહિતી%20આપો">ભાવ પૂછો</a></div>
-<div class="card"><div class="emoji">🔧</div><h3>મોબાઇલ રિપેરિંગ</h3><p class="small">વિવિધ કંપનીના મોબાઇલ રિપેરિંગ.</p><div class="price">ચાર્જ માટે પૂછો</div><a class="btn green" href="https://wa.me/917405750357?text=મોબાઇલ%20રિપેરિંગ%20માટે%20માહિતી%20જોઈએ">માહિતી મેળવો</a></div>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow">રાજુલામાં આપનું સ્વાગત છે</span>
+<h1>તમારી ટેકનોલોજીનું<br><span>વિશ્વાસુ સરનામું</span></h1>
+<p class="lead">નવા મોબાઇલ, મોબાઇલ રિપેરિંગ અને તમામ પ્રકારની મોબાઇલ એક્સેસરીઝ — વ્યાજબી ભાવે, એક જ જગ્યાએ.</p>
+<div class="actions"><a class="btn" href="https://wa.me/917405750357?text=નમસ્તે%20Royal%20Mobile%20Rajula" target="_blank" rel="noopener">WhatsApp પર વાત કરો</a><a class="btn dark" href="#services">અમારી સેવાઓ જુઓ</a></div>
+<div class="stats"><div class="stat"><strong>નવા મોબાઇલ</strong><small>તમામ કંપનીઓ</small></div><div class="stat"><strong>રિપેરિંગ</strong><small>વિશ્વાસુ સેવા</small></div><div class="stat"><strong>એક્સેસરીઝ</strong><small>વિવિધ વિકલ્પો</small></div></div>
+</div>
+<div class="hero-art"><span class="art-tag tag1">તમારી પસંદ • તમારો મોબાઇલ</span><div class="phone"></div><span class="art-tag tag2">ROYAL MOBILE · RAJULA</span></div>
 </div></section>
-<section class="section" id="services"><h2>⭐ અમારી સેવાઓ</h2><div class="grid">
-<div class="card"><h3>યોગ્ય ભાવ</h3><p class="small">વાજબી ભાવે મોબાઇલ અને એક્સેસરીઝ.</p></div>
-<div class="card"><h3>વિશ્વાસપાત્ર સેવા</h3><p class="small">ગ્રાહક સંતોષ અને મદદરૂપ માર્ગદર્શન.</p></div>
-<div class="card"><h3>WhatsApp સપોર્ટ</h3><p class="small">પ્રોડક્ટ અને ભાવ અંગે સીધી પૂછપરછ.</p></div>
+<section id="services"><div class="wrap"><div class="section-head"><h2>અમારી સેવાઓ</h2><p>તમારા મોબાઇલ માટે જરૂરી દરેક વસ્તુ અને સેવા એક જ જગ્યાએ.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">📱</div><h3>નવા મોબાઇલ</h3><p>તમામ જાણીતી કંપનીના નવા મોબાઇલ માટે પૂછપરછ કરો. તમારી જરૂરિયાત અને બજેટ મુજબ પસંદગીમાં મદદ.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>મોબાઇલ રિપેરિંગ</h3><p>વિવિધ પ્રકારની મોબાઇલ રિપેરિંગ સેવા. સમસ્યા જણાવો અને સર્વિસ વિશે માહિતી મેળવો.</p></div>
+<div class="card"><div class="icon">🎧</div><h3>મોબાઇલ એક્સેસરીઝ</h3><p>મોબાઇલ કવર, ટેમ્પર ગ્લાસ, બેક લેમિનેશન અને અન્ય મોબાઇલ એક્સેસરીઝ.</p></div>
+</div></div></section>
+
+<section class="gallery-section" id="gallery"><div class="wrap">
+<div class="section-head"><h2>અમારી પ્રોડક્ટ્સ</h2><p>Royal Mobile Rajula માં ઉપલબ્ધ મોબાઇલ કવર અને એક્સેસરીઝ જુઓ.</p></div>
+<h3 style="margin:0 0 16px">📱 Mobile Covers</h3>
+<div class="gallery-grid">
+<div class="gallery-card"><img src="WA0012.jpg" alt="Mobile Cover WA0012"><p>Mobile Cover</p></div>
+<div class="gallery-card"><img src="WA0018.jpg" alt="Mobile Cover WA0018"><p>Mobile Cover</p></div>
+</div>
+<h3 style="margin:30px 0 16px">🎧 Mobile Accessories</h3>
+<div class="gallery-grid">
+<div class="gallery-card"><img src="WA0028.jpg" alt="Mobile Accessory WA0028"><p>Mobile Accessories</p></div>
+<div class="gallery-card"><img src="WA0031.jpg" alt="Mobile Accessory WA0031"><p>Mobile Accessories</p></div>
+<div class="gallery-card"><img src="WA0032.jpg" alt="Mobile Accessory WA0032"><p>Mobile Accessories</p></div>
+<div class="gallery-card"><img src="WA0035.jpg" alt="Mobile Accessory WA0035"><p>Mobile Accessories</p></div>
+<div class="gallery-card"><img src="WA0036.jpg" alt="Mobile Accessory WA0036"><p>Mobile Accessories</p></div>
+<div class="gallery-card"><img src="WA0037.jpg" alt="Mobile Accessory WA0037"><p>Mobile Accessories</p></div>
+<div class="gallery-card"><img src="WA0044.jpg" alt="Mobile Accessory WA0044"><p>Mobile Accessories</p></div>
+<div class="gallery-card"><img src="WA0045.jpg" alt="Mobile Accessory WA0045"><p>Mobile Accessories</p></div>
+</div>
 </div></section>
-<section class="section" id="social"><h2>અમને સોશિયલ મીડિયા પર ફોલો કરો</h2><div class="social">
-<a href="https://www.instagram.com/royal_accessories_rajula/" target="_blank" rel="noopener">📸 Instagram</a>
-<a href="https://www.facebook.com/share/1BqovWvRa4/" target="_blank" rel="noopener">📘 Facebook</a>
-<a href="https://www.youtube.com/@royal_accessories_rajula_77" target="_blank" rel="noopener">▶ YouTube</a>
-<a href="https://chat.whatsapp.com/KRtsLkGBHuh0mWheHmfHRs?mode=gi_t" target="_blank" rel="noopener">🟢 WhatsApp ગ્રુપમાં જોડાઓ</a>
-</div></section>
-<section class="section contact" id="contact"><h2>📍 Royal Mobile Rajula</h2>
-<p>જૂની મામલતદાર વાળી શેરી, ટાવર રોડ, રાજુલા, ગુજરાત – 365560<br>📞 7405750357<br>📞 9924921957</p>
-<a class="btn green" href="tel:7405750357">Call Now</a>
-<a class="btn primary" href="https://wa.me/917405750357?text=નમસ્તે%20Royal%20Mobile%20Rajula">WhatsApp કરો</a>
-</section></main>
-<footer>© 2026 Royal Mobile Rajula · Thank you for visiting! 👑</footer>
+
+<section><div class="wrap"><div class="offer"><div><h2>તમારા મોબાઇલ માટે બધું જ!</h2><p>મોબાઇલ, રિપેરિંગ અને એક્સેસરીઝ માટે આજે જ સંપર્ક કરો.</p></div><a class="btn" href="https://wa.me/919924921957?text=નમસ્તે%20Royal%20Mobile%20Rajula" target="_blank" rel="noopener">હમણાં પૂછપરછ કરો</a></div></div></section>
+<section class="why" id="about"><div class="wrap why-grid"><div><span class="eyebrow">ROYAL MOBILE RAJULA</span><h2 style="font-size:clamp(30px,4vw,42px);line-height:1.2">સારી પસંદગી,<br>વ્યાજબી ભાવ</h2><p style="color:#667085">તમારા મોબાઇલની જરૂરિયાત માટે સરળ અને સહાયક સેવા આપવાનો અમારો પ્રયાસ છે. દુકાન પર આવો અથવા ફોન/WhatsApp દ્વારા પૂછપરછ કરો.</p></div>
+<div class="why-panel"><h3>અમને કેમ પસંદ કરો?</h3><div class="check"><b>✓</b><span>મોબાઇલ અને એક્સેસરીઝની વિવિધ પસંદગી</span></div><div class="check"><b>✓</b><span>રિપેરિંગ માટે પૂછપરછ અને માર્ગદર્શન</span></div><div class="check"><b>✓</b><span>વ્યાજબી ભાવમાં વિકલ્પો</span></div><div class="check"><b>✓</b><span>સરળ ફોન અને WhatsApp સંપર્ક</span></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><h2>અમારો સંપર્ક કરો</h2><p>મોબાઇલ, રિપેરિંગ અથવા એક્સેસરીઝ વિશે માહિતી માટે સંપર્ક કરો.</p></div>
+<div class="contact-grid"><div class="contact-box"><h3>દુકાનની માહિતી</h3>
+<div class="contact-row"><strong>Royal Mobile Rajula</strong>જુની મામલતદાર વાળી શેરી, ટાવર રોડ, રાજુલા</div>
+<div class="contact-row"><strong>ફોન નંબર</strong><a href="tel:7405750357">7405750357</a> · <a href="tel:9924921957">9924921957</a></div>
+<a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Royal+Mobile+Rajula+Gujarat" target="_blank" rel="noopener">Google Maps પર શોધો</a></div>
+<div class="contact-box"><h3>WhatsApp દ્વારા પૂછપરછ</h3><p style="color:#667085">તમારી જરૂરિયાતનો મેસેજ મોકલો. અમે તમને માહિતી આપવા મદદ કરીશું.</p>
+<div class="contact-row"><strong>WhatsApp</strong>7405750357</div>
+<a class="btn" href="https://wa.me/917405750357?text=નમસ્તે%2C%20મારે%20માહિતી%20જોઈએ%20છે." target="_blank" rel="noopener">મેસેજ મોકલો</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>ROYAL MOBILE RAJULA</strong><br><small>તમારી ટેકનોલોજીનું વિશ્વાસુ સરનામું.</small></div><small>© 2026 Royal Mobile Rajula. All rights reserved.</small></div></footer>
+<a class="float" href="https://wa.me/917405750357?text=નમસ્તે%20Royal%20Mobile%20Rajula" target="_blank" rel="noopener">WhatsApp</a>
 </body></html>
