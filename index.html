@@ -121,18 +121,22 @@ footer{background:#111821;color:#dce1e7;padding:30px 0}.foot{display:flex;justif
 <script>
 document.querySelectorAll('.gallery-card').forEach(function(product) {
   let name = product.querySelector('p').innerText;
-
   let button = document.createElement('a');
 
   button.href = 'https://wa.me/917405750357?text=' +
     encodeURIComponent('નમસ્તે, મને ' + name + ' વિશે માહિતી જોઈએ છે.');
-
   button.target = '_blank';
   button.rel = 'noopener';
-  button.innerText = '🟢 WhatsApp પર પૂછપરછ કરો';
+
+  button.innerHTML = `
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366">
+      <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.3ZM12.1 21.6a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.7 9.7 0 1 1 8.4 4.7Zm5.3-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.2-.3.2-.6.1-1.6-.8-2.7-1.5-3.8-3.3-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.7 1.1 2.9c.1.2 2 3 4.8 4.2 1.8.8 2.5.9 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.1-1.4-.1-.2-.3-.3-.5-.4Z"/>
+    </svg>
+    <span>Enquiry</span>
+  `;
 
   button.style.cssText =
-    'display:block;background:#25D366;color:white;padding:12px 8px;text-align:center;border-radius:8px;text-decoration:none;margin:10px;font-weight:bold;font-size:14px;';
+    'display:flex;width:fit-content;align-items:center;gap:6px;margin:8px auto 12px;padding:7px 14px;background:white;color:#263238;border:1px solid #25D366;border-radius:25px;text-decoration:none;font-weight:bold;font-size:13px;';
 
   product.appendChild(button);
 });
