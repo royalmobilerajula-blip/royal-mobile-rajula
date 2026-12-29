@@ -74,7 +74,6 @@ footer{background:#111821;color:#dce1e7;padding:30px 0}.foot{display:flex;justif
 <div class="gallery-grid">
 <div class="gallery-card"><img src="IMG-20261216-WA0012.jpg" alt="Mobile Cover WA0012"><p>Mobile Cover</p></div>
 <div class="gallery-card"><img src="IMG-20261216-WA0018.jpg" alt="Mobile Cover WA0018"><p>Mobile Cover</p></div>
-<div class="gallery-card"><img src="IMG-20261216-WA0023.jpg" alt="Mobile Cover WA0023"><p>Mobile Cover</p></div>
 <div class="gallery-card"><img src="IMG-20261220-WA0005.jpg" alt="Mobile Cover WA0005"><p>Mobile Cover</p></div>
 <div class="gallery-card"><img src="IMG-20261220-WA0025.jpg" alt="Mobile Cover WA0025"><p>Mobile Cover</p></div>
 <div class="gallery-card"><img src="IMG-20261216-WA0019.jpg" alt="Mobile Cover WA0019"><p>Mobile Cover</p></div>
@@ -120,12 +119,21 @@ footer{background:#111821;color:#dce1e7;padding:30px 0}.foot{display:flex;justif
 <a href="https://www.youtube.com/@royal_accessories_rajula_77" target="_blank">YouTube</a>
 </section>
 <script>
-document.querySelectorAll('.product').forEach(function(product) {
+document.querySelectorAll('.gallery-card').forEach(function(product) {
+  let name = product.querySelector('p').innerText;
+
   let button = document.createElement('a');
-  button.href = 'https://wa.me/917405750357?text=I%20am%20interested%20in%20this%20product';
+
+  button.href = 'https://wa.me/917405750357?text=' +
+    encodeURIComponent('નમસ્તે, મને ' + name + ' વિશે માહિતી જોઈએ છે.');
+
   button.target = '_blank';
-  button.innerText = 'WhatsApp પર પૂછપરછ કરો';
-  button.style = 'display:block;background:#25D366;color:white;padding:12px;text-align:center;border-radius:8px;text-decoration:none;margin-top:10px;';
+  button.rel = 'noopener';
+  button.innerText = '🟢 WhatsApp પર પૂછપરછ કરો';
+
+  button.style.cssText =
+    'display:block;background:#25D366;color:white;padding:12px 8px;text-align:center;border-radius:8px;text-decoration:none;margin:10px;font-weight:bold;font-size:14px;';
+
   product.appendChild(button);
 });
 </script>
